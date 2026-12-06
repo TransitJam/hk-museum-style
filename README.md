@@ -256,7 +256,7 @@ A practical, searchable editorial reference for international museum symposia, e
 #### Title Case (Presentation & Session Titles)
 * Format all presentation and session titles in standard **Title Case**: capitalise the first and last words and all principal words; lowercase short articles (*a*, *an*, *the*), coordinating conjunctions (*and*, *but*, *or*), and short prepositions (*as*, *at*, *by*, *for*, *in*, *of*, *on*, *to*, *with*). However, the first word after a colon would always be capitalised.
   * *Correct:* **Building Museums in Space: The Archival Challenges**
-  * *Avoid:* **Building Museums in Space: the Archival Challenges**
+  * *Avoid:* Building Museums in Space: the Archival Challenges
   * *Avoid:* Building museums in space: the archival challenges
 
 #### Titles & Ranks (People)

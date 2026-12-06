@@ -8,7 +8,7 @@ Good museum writing is practically invisible on the wall. Clear, consistent copy
 Drawn from real editorial queries across events and exhibitions for Hong Kong’s public museums, this style guide offers a simple, practical framework for producing high-quality, publication-ready English copy.
 
 ### Recommended use
-Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, quotation marks, etc.), copy-paste the full guide into an LLM prompt, or attach the .md file to your AI session with instructions to edit all copy according to these rules.
+Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, quotation marks, etc.), copy-paste the full guide into an LLM prompt, or attach the .md file to your AI session with instructions to edit all copy according to these style principles.
 
 ---
 

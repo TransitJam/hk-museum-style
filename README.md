@@ -1,12 +1,14 @@
 # Museum & Heritage Editorial Style Guide (Working Draft)
 
-**Version:** v0.9 (December 2026) · **Status:** Independent Working Reference (Unofficial)
 
-> **Note:** This is an independent, work-in-progress editorial style reference compiled for curatorial, exhibition, and conference publishing in Hong Kong. It is not an official publication of any museum or government department.
+***Version:** v0.9 (December 2026)* 
 
-A practical, searchable editorial reference for international museum symposia, exhibitions, curatorial labels, and speaker biographies.
+Good museum writing is practically invisible on the wall. Clear, consistent copy lightens the visitor experience and allows the exhibits and museology to be truly seen.  
 
-> **How to Search This Guide:** Press **`Ctrl+F`** (Windows) or **`Cmd+F`** (Mac) to jump directly to any term, or click the **Outline icon** (top-left of the document header on GitHub) to browse the **A–Z Quick-Lookup Reference**.
+Drawn from real editorial queries across events and exhibitions for Hong Kong’s public museums, this style guide offers a simple, practical framework for producing high-quality, publication-ready English copy.
+
+### Recommended use
+Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, quotation marks, etc.), copy-paste the full guide into an LLM prompt, or attach the .md file to your AI session with instructions to edit all copy according to these rules.
 
 ---
 

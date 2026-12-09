@@ -124,9 +124,9 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
 #### En-Dashes *(see **D – Dashes**)*
 
 #### Exhibitions, Galleries & Journals
-* **Italicise** temporary or curated exhibition titles and academic journal names; keep permanent gallery spaces, museums, and institutions in plain Roman text.
-  * *Correct:* curated ***Echoes of the Silk Road*** and ***Modernity in Motion***; installed at **the Gallery of Contemporary Craft**; published in ***Studies in Conservation***
-  * *Avoid:* curated Echoes of the Silk Road / installed at *the Gallery of Contemporary Craft*
+* **Books, Monographs & Journals (Italicised):** Always **italicise** book, monograph, and academic journal titles (*Studies in Conservation*, *Concepts, Practices, and Reflections on Museum Curation*).
+
+* **Exhibition Titles:** Depending on institutional or series house style, enclose temporary or curated exhibition titles in **double quotation marks** (**“Echoes of the Silk Road”**) or **italics** (***Echoes of the Silk Road***) – confirm the preferred convention at the outset of each project and apply it uniformly. Keep permanent gallery spaces, museums, and institutions in plain Roman text (**the Gallery of Contemporary Craft**).
 
 ---
 
@@ -234,10 +234,9 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
 
 ### Q
 
-#### Quotation Marks (UK Single-Quote Standard)
-* Use **single (and curly) quotation marks (`‘...’`)** for summit themes, talk titles, awards, and quoted phrases, placing final punctuation outside the closing quote unless it belongs to the original quotation. Reserve **double quotation marks (`“...”`)** strictly for quotes within quotes.
-  * *Correct:* Under the theme of **‘Fresh Starts’**, the session explores the notion of **‘Museums as Catalysts for Change’.**
-  * *Avoid:* Under the theme of *"Fresh Starts"*, the session explores the notion of *"Museums as Catalysts for Conservation."*
+#### Quotation Marks (Double vs. Single Quotes)
+* **House Preference:** Use curly double quotation marks (`“...”`) for themes, slogans, exhibition titles, and awards, reserving single quotation marks (`‘...’`) for nested quotes. Place final punctuation outside the closing mark unless part of the original quote.
+
 
 ---
 

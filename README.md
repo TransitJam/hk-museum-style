@@ -1,44 +1,55 @@
 # Museum & Heritage Editorial Style Guide (Working Draft)
 
+**Version:** *v0.9 (December 2026)*
 
-***Version:** v0.9 (December 2026)* 
-
-Good museum writing is practically invisible on the wall. Clear, consistent copy lightens the visitor experience and allows the exhibits and museology to be truly seen.  
+Good museum writing is practically invisible on the wall. Clear, consistent copy lightens the visitor experience and allows the exhibits and museology to be truly seen.
 
 Drawn from real editorial queries across events and exhibitions for Hong Kong’s public museums, this style guide offers a simple, practical framework for producing high-quality, publication-ready English copy.
 
-### Recommended use
-Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, quotation marks, etc.), copy-paste the full guide into an LLM prompt, or attach the .md file to your AI session with instructions to edit all copy according to these style principles.
+### Recommended Use
+Search this page (`Ctrl+F` / `Cmd+F`) for specific style queries (dates, en-dashes, quotation marks, etc.), or attach the `.md` file to an editorial workflow or AI prompt to apply these principles consistently.
 
 ---
 
-## Part 1: Core Editorial Principles
+## 1. Forms of Copy & Editorial Authorities
 
-### 1.1 Baseline Orthography & Reference Manuals
-* **UK English Standard:** All copy must strictly follow **UK English** spelling and punctuation (*civilisation*, *programme*, *honour*, *traveller*, *curated*), using the ***Oxford Guide to Style / New Hart’s Rules*** as the institutional baseline under Hong Kong’s Commonwealth editorial framework.
-* **Prose Clarity & Register:** Cross-reference prose style disputes against ***The Economist Style Guide***. Favour active verbs, short clauses, and concrete nouns; trim passive noun stacks and bureaucratic padding.
+### 1.1 Forms of Copy
+Different museum and heritage formats place distinct demands on structure, register, and length:
 
-### 1.2 The Four Pillars of Museum Copy
-1. **Dignified, Accessible Voice:** Write for an educated international readership without academic jargon or translated bureaucratic boilerplate.
-2. **Consistency Over Mechanical Dogma:** Maintain uniform capitalisation, punctuation, and numbering across multi-speaker tables, wall panels, and catalogues.
-3. **Cultural Precision:** Respect statutory Hong Kong place names, historical terminology, and accurate *pinyin* romanisation.
-4. **Defensive Grammar:** Eliminate dangling modifiers, mismatched parallel lists, and pluralised uncountable mass nouns.
-5. **The Orwell Escape Hatch (Common Sense First):** Following George Orwell’s classic sixth rule of writing – *“Break any of these rules sooner than say anything outright barbarous”* – never enforce a mechanical rule if doing so produces clunky, unnatural, or misleading English. Clarity and ear always outrank rigid consistency.
+* **Wall Texts & Object Labels:** Written for standing visitors. Prioritise short sentences, active verbs, immediate visual hooks, and strict word-count discipline without sacrificing scholarly accuracy.
+* **Extended Digital & QR-Code Texts:** Designed for mobile reading and deeper engagement. Allow fuller historical or technical context, broken into short, scannable paragraphs with clear subheadings.
+* **Conference & Summit Programme Booklets:** Speaker biographies, session synopses, and institutional profiles. Balance academic and professional credentials with warm, engaging prose that invites delegates into the conversation.
+* **Official Forewords, Letters & Speeches:** Messages from museum directors, curators, and government or cultural officials. Preserve exact protocol titles, diplomatic nuances, and official institutional phrasing while smoothing out translationese.
+* **Exhibition Catalogues, Monographs & Press Releases:** Long-form essays, artwork captions, credit lines, and media announcements. Enforce rigorous consistency across citations, dimensions, accession details, and house terminology.
 
+### 1.2 Authorities & House Overrides
+* **Primary Authorities:** Standard British English (`-ise`, `-our`, `-re`, `programme`, `artefact`, `catalogue`, `practise` [verb] / `practice` [noun]), following the *New Oxford Style Manual* and the *Oxford English Dictionary*.
+* **Project Overrides:** Where a commissioning museum or cultural body maintains established house conventions (such as specific romanisation systems, local institutional spellings, or preferred title formatting), those project-level rules take precedence.
+
+---
+
+## 2. Quick-Reference Basics
+
+* **Quotation Marks:** Use curly double quotation marks (`“...”`) for direct speech, exhibition and programme titles, and quoted terms in running text. Reserve single quotation marks (`‘...’`) strictly for quotes within quotes.
+* **Italics:** Italicise titles of books, monographs, periodicals, films, and individual artworks/installations (unless house style specifies quotation marks). Do not italicise common foreign terms absorbed into English (e.g., café, oeuvre, *in situ*).
+* **Dashes:** Use unspaced hyphens (`-`) for compound modifiers (`world-class`, `21st-century`) and unspaced en-dashes (`–`) for number and date ranges (`2005–2020`). Use spaced en-dashes (` – `) for parenthetical breaks in running text – never unspaced em-dashes.
+* **Commas:** Use the serial (Oxford) comma before `and` or `or` in lists of three or more items (`arts, humanities, and sciences`).
+* **Numbers & Measurements:** Spell out numbers one through ten (`seven million`, `ten thematic displays`, `five thousand artefacts`); use numerals for 10 and above, as well as for all measurements, ages, percentages, and time (`14 years`, `200,000 square metres`, `50 years`). Do not use superscripts on ordinals (`20th century`, `21st Century`).
+* **Dates & Time:** Use day–month–year order without commas (`11 December 2026`, `May 2026`). Use the 12-hour clock with spaced `a.m.` / `p.m.` or 24-hour notation consistently within a document.
+* **Titles & Names:** Omit full stops after contractions (`Dr`, `Mr`, `Ms`). On subsequent mentions in biographies, use given names for Western figures (`Ken`) and family names for East Asian figures (`Ding`, `Ji`), unless dedicated event/booklet style dictates otherwise.
+* **Tone & Clarity:** Edit out bureaucratic padding and translationese (*facilitate*, *in-depth*, *at various levels*) in favour of crisp, idiomatic English.
 
 ---
 
-## Part 2: A–Z Quick-Lookup Reference
-
----
+## 3. A–Z Editorial Reference
 
 ### A
 
 #### Academic Degrees & Disciplines *(see also **D – Degrees**)*
-* **Generic Degree Phrases (Lowercase):** Lowercase generic degree descriptions using `'s` or the word *degree*, as well as all academic fields and disciplines.
+* **Generic Degree Phrases (Lowercase):** Lowercase generic degree descriptions using `’s` or the word *degree*, as well as all academic fields and disciplines.
   * *Correct:* **a bachelor’s degree in law** / **a master’s degree in heritage studies** / **a PhD in conservation** / **materials science** / **textile design** / **archaeology**
-  * *Avoid:* *Master's degree in Heritage Studies* / *PhD in Conservation* / *material science* / *Textile Design*
-* **Formal Named Degree Titles & Abbreviations (Capitalised):** Capitalise exact statutory degree names (without `'s`) and standard degree abbreviations.
+  * *Avoid:* *Master’s degree in Heritage Studies* / *PhD in Conservation* / *material science* / *Textile Design*
+* **Formal Named Degree Titles & Abbreviations (Capitalised):** Capitalise exact statutory degree names (without `’s`) and standard degree abbreviations.
   * *Correct:* **Bachelor of Laws** / **Master of Engineering** / **BA** / **MA** / **PhD**
 
 #### Active Voice in Captions & Chronologies *(see also **C – Chronologies & Timelines**)*
@@ -60,7 +71,7 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
   * *Correct:* **Chen Ming is Director of the Provincial Museum. He graduated from...**
   * *Avoid:* Graduated from university with a degree in history. Currently Director of the Provincial Museum.
 
-#### Bureaucratic & Translated Clichés ("Translationese")
+#### Bureaucratic & Translated Clichés (Translationese)
 * Replace literal mainland-Chinese administrative boilerplate with natural, dignified international museum prose:
   * *Cultural relics* (*文物*) → **historical treasures**, **artefacts**, or **collections**
   * *In recent years* (*近年来*) / *Looking ahead* (*展望未来*) → Anchor in a concrete action or vision
@@ -85,7 +96,7 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
   * *Avoid:* London, UK / Paris, France
 
 #### Credit Lines (Museums & Collections)
-* Source and institutional credit lines (*"Courtesy of..."*, *"Collection of..."*) stand outside narrative prose: preserve formal organisational articles (**the**), and omit final full stops.
+* Source and institutional credit lines (*“Courtesy of...”*, *“Collection of...”*) stand outside narrative prose: preserve formal organisational articles (**the**), and omit final full stops.
   * *Correct:* **Collection of the Hong Kong Museum of History** / **Courtesy of the Provincial Library**
   * *Avoid:* Collection of Hong Kong Museum of History.
 
@@ -103,7 +114,7 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
   * *Correct:* **Grounded in the core functions of museums – conservation, research, and education – the symposium...**
   * *Avoid:* Grounded in the core functions of museums—conservation, research, and education—the symposium...
 * **Ranges (Dates, Numbers, Dynasties, Country Pairings):** Use **unspaced en-dashes (`–`)**.
-  * *Correct:* **1925–1946** / **1950s–1960s** / **Tang–Song ceramics** / **‘China–Italy Design Showcase’**
+  * *Correct:* **1925–1946** / **1950s–1960s** / **Tang–Song ceramics** / **“China–Italy Design Showcase”**
   * *Avoid:* 1925-1946 / 1925 - 1946 / China-Italy
 
 #### Dates (UK Day–Month–Year Format) *(see also **D – Dashes**, **N – Numbers**)*
@@ -175,7 +186,7 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
 
 #### Legal & Statutory Categories
 * Capitalise official, legally binding historical categories and enclose them in single quotation marks to denote their statutory weight.
-  * *Correct:* **‘Modern Marriages’** and **‘Customary Marriages’**
+  * *Correct:* **“Modern Marriages”** and **“Customary Marriages”**
 
 ---
 
@@ -198,9 +209,11 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
 * **No ALL-CAPS Surnames:** Convert ALL-CAPS surnames from agency tables into standard Title Case (**Ross Geller**, not *Ross GELLER*).
 * **Second Mention:**
   * **Chinese speakers:** Use family name only (**Chen**, **Lin**) or pronouns (**he** / **she**). Never use a two-syllable Chinese given name alone.
-  * **Western speakers:** Use surname or given name selectively where natural for a warm, accessible register.
 
-#### National Frameworks ("New China")
+  * **Western speakers:** Use given name (**Ken**, **Elena**) or pronouns (**he** / **she**) on subsequent mentions for a warm, accessible register.
+
+
+#### National Frameworks (“New China”)
 * Capitalise official political designations as proper noun adjuncts without the definite article **the**.
   * *Correct:* **contributions to New China**
   * *Avoid:* contributions to *the* New China
@@ -236,6 +249,9 @@ Search this page (Ctrl+F / Cmd+F) for specific style queries (dates, en-dashes, 
 
 #### Quotation Marks (Double vs. Single Quotes)
 * **House Preference:** Use curly double quotation marks (`“...”`) for themes, slogans, exhibition titles, and awards, reserving single quotation marks (`‘...’`) for nested quotes. Place final punctuation outside the closing mark unless part of the original quote.
+* *Correct:* **...created the “Museums in Space” exhibit along the theme of “Culture for Astronauts” promoted by...**
+
+* *Avoid:* ...served as *Museums in Space* Executive Director
 
 
 ---

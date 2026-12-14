@@ -185,7 +185,7 @@ Different museum and heritage formats place distinct demands on structure, regis
 ### L
 
 #### Legal & Statutory Categories
-* Capitalise official, legally binding historical categories and enclose them in single quotation marks to denote their statutory weight.
+* Capitalise official, legally binding historical categories and enclose them in double quotation marks to denote their statutory weight.
   * *Correct:* **“Modern Marriages”** and **“Customary Marriages”**
 
 ---

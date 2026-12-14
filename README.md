@@ -54,8 +54,8 @@ Different museum and heritage formats place distinct demands on structure, regis
 
 #### Active Voice in Captions & Chronologies *(see also **C – Chronologies & Timelines**)*
 * Convert flat noun labels or passive fragments into direct, active past-tense sentences.
-  * *Correct:* **The Student Council and the Academic Department jointly published a ten-day journal.**
-  * *Avoid:* A ten-day newspaper, jointly edited by the Student Council, began publication.
+  * *Correct:* **The Moon Studies Department published a full-colour journal.**
+  * *Avoid:* A full-colour journal, edited by the Moon Studies Department, began publication.
 
 #### Administrative & Historical Areas *(see also **G – Geographical Names**)*
 * Preserve formal historical boundaries rather than collapsing them into modern commercial shortcuts.
@@ -68,8 +68,8 @@ Different museum and heritage formats place distinct demands on structure, regis
 
 #### Biographical Openings (No Sentence Fragments)
 * Begin every speaker biography with a complete grammatical sentence naming the subject and leading with their current primary role – never bury the lede or open with a participial fragment.
-  * *Correct:* **Chen Ming is Director of the Provincial Museum. He graduated from...**
-  * *Avoid:* Graduated from university with a degree in history. Currently Director of the Provincial Museum.
+  * *Correct:* **Chan Bing is Director of the Ancient Farm Tools Museum. He graduated from...**
+  * *Avoid:* Graduated from university with a degree in history. Currently Director of the Ancient Farm Tools Museum.
 
 #### Bureaucratic & Translated Clichés (Translationese)
 * Replace literal mainland-Chinese administrative boilerplate with natural, dignified international museum prose:
@@ -83,11 +83,11 @@ Different museum and heritage formats place distinct demands on structure, regis
 ### C
 
 #### Chinese Personal Names *(see also **N – Names (Personal)**)*
-* Introduce all speakers by their full name on first mention. Thereafter, refer to **Chinese speakers** strictly by their **family name** (e.g., **Chen**, **Lin**, **Zhao**) or pronouns (**he** / **she**) – never by their two-syllable given name alone (*Ming*, *Xiaoyan*). Note, with Western names in bios etc, use the first name after the first use of full name.
+* Introduce all speakers by their full name on first mention. Thereafter, refer to **Chinese speakers** strictly by their **family name** (e.g., **Chen**, **Lin**, **Zhao**) or pronouns (**he** / **she**) – never by their two-syllable given name alone (*Ming*, *Xiaoyan*). Note, with Western names in bios etc, usually use the first name after the first use of full name.
 
 #### Chronologies & Timelines *(see also **A – Active Voice**, **P – Punctuation Parity**)*
 * Enforce horizontal punctuation parity across all grid rows: if multi-sentence entries use full stops, every active sentence row – including brief entries – must end with a period.
-  * *Correct:* `Classes began.` / `The institute was formally founded.`
+  * *Correct:* `Classes began.` / `The sailing school was formally founded.`
   * *Avoid:* Leaving short active rows unpunctuated while longer rows carry periods.
 
 #### Cities (Major International Hubs)
@@ -106,13 +106,13 @@ Different museum and heritage formats place distinct demands on structure, regis
 
 #### Dangling Modifiers
 * Never open a biographical sentence with a descriptive participial or adjectival phrase unless the person themselves is the immediate grammatical subject of the main clause.
-  * *Correct:* **Known as a pioneering conservator, Elena Rossi began her career in Milan.**
-  * *Avoid:* Known as a pioneering conservator, Elena Rossi’s career began in Milan.
+  * *Correct:* **Known as a pioneering astrophysicist, Elena Rossi began her career in Cambridge, UK.**
+  * *Avoid:* Known as a pioneering astrophysicist, Elena Rossi’s career began in Cambridge, UK.
 
 #### Dashes (Spaced En-Dashes vs. Unspaced Ranges) *(see also **E – En-Dashes**, **R – Ranges**)*
 * **Parenthetical / Narrative Breaks:** Use **spaced en-dashes (` – `)** with a single space on either side. Avoid unspaced em-dashes (`—`), which visually crowd the text.
-  * *Correct:* **Grounded in the core functions of museums – conservation, research, and education – the symposium...**
-  * *Avoid:* Grounded in the core functions of museums—conservation, research, and education—the symposium...
+  * *Correct:* **Grounded in the core functions of museum bus stops – shelter, information, and seating – the new facility…**
+  * *Avoid:* Grounded in the core functions of museum bus stops—shelter, information, and seating—the symposium…
 * **Ranges (Dates, Numbers, Dynasties, Country Pairings):** Use **unspaced en-dashes (`–`)**.
   * *Correct:* **1925–1946** / **1950s–1960s** / **Tang–Song ceramics** / **“China–Italy Design Showcase”**
   * *Avoid:* 1925-1946 / 1925 - 1946 / China-Italy
@@ -130,12 +130,12 @@ Different museum and heritage formats place distinct demands on structure, regis
 
 #### Ellipses
 * Use the single Unicode ellipsis character (**…**) with a space following it when trailing off evocatively between clauses (never three separate periods, which can split across line breaks in typesetting).
-  * *Correct:* **The call of the wild toads across the Tai Po wetlands… for over a thousand years**
+  * *Correct:* ** The bells of the old clock tower echoed across the harbour… for over a century, poets have marvelled etc**
 
 #### En-Dashes *(see **D – Dashes**)*
 
 #### Exhibitions, Galleries & Journals
-* **Books, Monographs & Journals (Italicised):** Always **italicise** book, monograph, and academic journal titles (*Studies in Conservation*, *Concepts, Practices, and Reflections on Museum Curation*).
+* **Books, Monographs & Journals (Italicised):** Always **italicise** book, monograph, and academic journal titles (*Studies in Architecture*, *Concepts, Practices, and Reflections on Museum Design*).
 
 * **Exhibition Titles:** Depending on institutional or series house style, enclose temporary or curated exhibition titles in **double quotation marks** (**“Echoes of the Silk Road”**) or **italics** (***Echoes of the Silk Road***) – confirm the preferred convention at the outset of each project and apply it uniformly. Keep permanent gallery spaces, museums, and institutions in plain Roman text (**the Gallery of Contemporary Craft**).
 

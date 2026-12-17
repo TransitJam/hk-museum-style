@@ -213,7 +213,9 @@ Different museum and heritage formats place distinct demands on structure, regis
 ### N
 
 #### Names (Personal & Speaker Headings) *(see also **C – Chinese Personal Names**)*
-* **No ALL-CAPS Surnames:** Convert ALL-CAPS surnames from agency tables into standard Title Case (**Ross Geller**, not *Ross GELLER*).
+
+* **Surnames in Body Text vs. Speaker Lists:** Always convert ALL-CAPS surnames to standard Title Case in running body text (**Ross Geller**, not *Ross GELLER*). Note that some projects set surnames in ALL CAPS in speaker tables or indexes as a layout-stage design rule: confirm at the start of the project whether table headers and indexes should use ALL CAPS or Title Case.
+
 * **Second Mention:**
   * **Chinese speakers:** Use family name only (**Chen**, **Lin**) or pronouns (**he** / **she**). Never use a two-syllable Chinese given name alone.
 

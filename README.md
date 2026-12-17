@@ -278,10 +278,13 @@ Different museum and heritage formats place distinct demands on structure, regis
 ### T
 
 #### Title Case (Presentation & Session Titles)
-* Format all presentation and session titles in standard **Title Case**: capitalise the first and last words and all principal words; lowercase short articles (*a*, *an*, *the*), coordinating conjunctions (*and*, *but*, *or*), and short prepositions (*as*, *at*, *by*, *for*, *in*, *of*, *on*, *to*, *with*). However, the first word after a colon would always be capitalised.
-  * *Correct:* **Building Museums in Space: The Archival Challenges**
-  * *Avoid:* Building Museums in Space: the Archival Challenges
-  * *Avoid:* Building museums in space: the archival challenges
+* Format all presentation and session titles in standard **Title Case**:
+  * **Always capitalise:** The first and last words of a title or subtitle (including the first word after a colon), plus **all principal words** (nouns, pronouns, verbs, adjectives, and adverbs) regardless of length (*Art*, *New*, *Role*, *Past*).
+  * **Lowercase:** Short articles (*a*, *an*, *the*), coordinating conjunctions (*and*, *but*, *or*, *nor*, *yet*, *so*), and **short prepositions of four letters or fewer** (*as*, *at*, *by*, *for*, *from*, *in*, *into*, *of*, *on*, *to*, *with*).
+  * **Capitalise longer prepositions (five letters or more):** *Across*, *After*, *Before*, *Between*, *Beyond*, *Through*, *Under*.
+  * *Correct:* **Building Bridges Across Civilisations: The Art of Archival Care** / **A Line Between Past and Present**
+  * *Avoid:* Building Bridges across Civilisations: the Art of Archival Care / A Line between Past and Present
+
 
 #### Titles & Ranks (People)
 * **Capitalised Specific Roles:** Capitalise formal executive, academic, or civic titles attached directly to a named institution or association without an indefinite article. Note that **Vice Chairman** is unhyphenated.

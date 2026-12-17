@@ -134,6 +134,11 @@ Different museum and heritage formats place distinct demands on structure, regis
 
 #### En-Dashes *(see **D – Dashes**)*
 
+#### Enquiry vs. Inquiry
+* Follow standard British English usage: use **enquiry** (and **enquire**) for general questions, public curiosity, intellectual exploration, and learning; reserve **inquiry** strictly for formal official, judicial, or parliamentary investigations.
+  * *Correct:* **scientific enquiry** / **visitor enquiries** / **a public inquiry into heritage funding**
+  * *Avoid:* scientific inquiry / visitor inquiries
+
 #### Exhibitions, Galleries & Journals
 * **Books, Monographs & Journals (Italicised):** Always **italicise** book, monograph, and academic journal titles (*Studies in Architecture*, *Concepts, Practices, and Reflections on Museum Design*).
 
@@ -169,6 +174,8 @@ Different museum and heritage formats place distinct demands on structure, regis
 #### Institutions & Corporate Names (Abbreviations)
 * **Full Name First:** Always write out the full official name of a museum, university, government body, or corporate sponsor on first mention.
 * **Second & Subsequent Mentions:** Use an established abbreviation or acronym (e.g., **ICOM**, **UNESCO**, **LCSD**) only when widely recognised or formally defined on first mention (**the Leisure and Cultural Services Department (LCSD)**). Never invent informal shorthand or nicknames for institutions or companies (e.g., avoid shortening *Barclays Capital* to *BarCap* or *Hong Kong Museum of Art* to *HKMA* without context). Where a full name is cumbersome on repeat mention, refer back cleanly as **the museum**, **the department**, or **the university**.
+
+#### Inquiry vs. Enquiry *(see **E – Enquiry vs. Inquiry**)*
 
 #### Italics *(see **E – Exhibitions, Galleries & Journals** and **R – Romanisation & Pinyin**)*
 
